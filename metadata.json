@@ -1,0 +1,6 @@
+{
+  "name": "Appetit — Mualliflik Oshxonasi",
+  "description": "Ochiq olovda tayyorlangan taomlar, mavsumiy salatlar va mualliflik shirinliklari. Toshkentdagi Appetit restoranidan onlayn buyurtma va stol bron qilish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
